@@ -1,0 +1,218 @@
+﻿@using System.Security.Claims
+
+@{
+    ViewData["Title"] = "Student Dashboard";
+}
+
+<style>
+    .student-profile-card {
+        background: linear-gradient(135deg, #ff6b00 0%, #ff9f43 100%);
+        color: white;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 10px 20px rgba(255, 107, 0, 0.2);
+        margin-bottom: 30px;
+    }
+
+    .student-avatar {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        border: 4px solid rgba(255, 255, 255, 0.5);
+        object-fit: cover;
+    }
+
+    .stat-box {
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 10px;
+        padding: 15px;
+        text-align: center;
+        backdrop-filter: blur(5px);
+    }
+
+    .schedule-today {
+        background: white;
+        border-radius: 15px;
+        padding: 25px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        height: 100%;
+    }
+
+    .schedule-item {
+        border-left: 4px solid #ff6b00;
+        padding-left: 15px;
+        margin-bottom: 20px;
+        position: relative;
+    }
+
+    .schedule-time {
+        font-weight: bold;
+        color: #ff6b00;
+        font-size: 0.9rem;
+    }
+
+    .function-card {
+        border: none;
+        border-radius: 15px;
+        transition: all 0.3s;
+        overflow: hidden;
+    }
+
+        .function-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+    .card-img-overlay-custom {
+        background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        color: white;
+    }
+
+    .hover-orange:hover {
+        color: #ff6b00 !important;
+    }
+
+        .hover-orange:hover .bg-light {
+            background-color: #fff3e0 !important;
+        }
+</style>
+
+<div class="container py-4">
+    <div class="student-profile-card">
+        <div class="row align-items-center">
+            <div class="col-md-8 d-flex align-items-center">
+                <img src="https://img.freepik.com/free-psd/3d-illustration-person-with-sunglasses_23-2149436188.jpg" alt="Avatar" class="student-avatar me-4">
+                <div>
+                    <h2 class="fw-bold mb-1">Hello, @User.Identity.Name!</h2>
+                    <p class="mb-0 opacity-75"><i class="bi bi-mortarboard-fill me-2"></i>Information Technology Student</p>
+                    <div class="d-flex mt-2 gap-3">
+                        <span class="badge bg-white text-dark"><i class="bi bi-person-badge me-1"></i>Student</span>
+                        <span class="badge bg-success"><i class="bi bi-check-circle me-1"></i>Online</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="d-flex gap-2 justify-content-end">
+                    <div class="stat-box flex-grow-1">
+                        <h3 class="fw-bold mb-0">@(ViewBag.GPA ?? 0)</h3>
+                        <small>GPA</small>
+                    </div>
+
+                    <div class="stat-box flex-grow-1">
+                        <h3 class="fw-bold mb-0">@(ViewBag.CourseCount ?? 0)</h3>
+                        <small>Completed Courses</small>
+                    </div>
+
+                    <div class="stat-box flex-grow-1">
+                        @{
+                            int fails = ViewBag.FailedCourses ?? 0;
+                            string textClass = fails > 0 ? "text-danger" : "";
+                        }
+                        <h3 class="fw-bold mb-0 @textClass">@fails</h3>
+                        <small class="@textClass">Failed Courses</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-8">
+            <h4 class="fw-bold mb-3 border-start border-4 border-warning ps-3">Learning Services</h4>
+            <div class="row">
+
+                <div class="col-md-6 mb-4">
+                    <div class="card function-card h-100 text-white bg-dark">
+                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80" class="card-img opacity-50" style="height: 200px; object-fit: cover;">
+                        <div class="card-img-overlay d-flex flex-column justify-content-end p-3">
+                            <h5 class="card-title fw-bold"><i class="bi bi-calendar-week me-2"></i>Schedule & Grades</h5>
+                            <p class="card-text small">View your study schedule and academic results.</p>
+                            <div class="d-flex gap-2">
+                                <a asp-controller="Schedules" asp-action="MySchedule" class="btn btn-sm btn-primary flex-grow-1">Schedule</a>
+                                <a asp-controller="Grades" asp-action="MyGrades" class="btn btn-sm btn-outline-light flex-grow-1">Grades</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <div class="card function-card h-100 text-white bg-dark">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80" class="card-img opacity-50" style="height: 200px; object-fit: cover;">
+                        <div class="card-img-overlay d-flex flex-column justify-content-end p-3">
+                            <h5 class="card-title fw-bold"><i class="bi bi-globe me-2"></i>Online Services</h5>
+                            <p class="card-text small">Register credits, request leave online.</p>
+                            <a asp-controller="OnlineServices" asp-action="Index" class="btn btn-sm btn-warning text-dark fw-bold">Access</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-12">
+                    <div class="card border-0 shadow-sm p-3">
+                        <div class="d-flex justify-content-around text-center flex-wrap">
+
+                            <a asp-controller="Tuitions" asp-action="MyTuition" class="text-decoration-none text-secondary hover-orange p-2">
+                                <div class="bg-light rounded-circle p-3 mb-2 mx-auto" style="width: 60px; height: 60px;">
+                                    <i class="bi bi-wallet2 fs-4 text-success"></i>
+                                </div>
+                                <span class="fw-bold small">Tuition</span>
+                            </a>
+
+                            <a asp-controller="Courses" asp-action="Index" class="text-decoration-none text-secondary hover-orange p-2">
+                                <div class="bg-light rounded-circle p-3 mb-2 mx-auto" style="width: 60px; height: 60px;">
+                                    <i class="bi bi-journal-bookmark fs-4 text-primary"></i>
+                                </div>
+                                <span class="fw-bold small">Courses</span>
+                            </a>
+
+                            <a asp-controller="Users" asp-action="Details"
+                               asp-route-id="@User.FindFirstValue("UserId")"
+                               class="text-decoration-none text-secondary hover-orange p-2">
+                                <div class="bg-light rounded-circle p-3 mb-2 mx-auto" style="width: 60px; height: 60px;">
+                                    <i class="bi bi-person-fill fs-4 text-info"></i>
+                                </div>
+                                <span class="fw-bold small">Profile</span>
+                            </a>
+
+                            <a asp-controller="Feedbacks" asp-action="Create" class="text-decoration-none text-secondary hover-orange p-2">
+                                <div class="bg-light rounded-circle p-3 mb-2 mx-auto" style="width: 60px; height: 60px;">
+                                    <i class="bi bi-chat-dots fs-4 text-danger"></i>
+                                </div>
+                                <span class="fw-bold small">Feedback</span>
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-lg-4 mt-4 mt-lg-0">
+            <div class="schedule-today">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h5 class="fw-bold mb-0">Today</h5>
+                    <span class="badge bg-primary">@DateTime.Now.ToString("dd/MM")</span>
+                </div>
+
+                <div class="text-center py-4 text-muted">
+                    <i class="bi bi-cup-hot mb-2" style="font-size: 2rem;"></i>
+                    <p class="small">Please check details in the “Schedule” section.</p>
+                </div>
+
+                <div class="mt-4 pt-3 border-top">
+                    <h6 class="fw-bold mb-3">Notifications</h6>
+                    <div class="alert alert-warning p-2 small">
+                        <i class="bi bi-bell-fill me-1"></i> Tuition payment deadline: <b>30/11</b>.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>

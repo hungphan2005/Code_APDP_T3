@@ -1,0 +1,92 @@
+﻿:root {
+    --main-orange: #FF6B00;
+    --dark-orange: #CC5500;
+    --light-orange: #FFF2E5;
+    --text-dark: #2D3436;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    color: var(--text-dark);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+    body > .container {
+        flex: 1 0 auto;
+    }
+
+.footer {
+    flex-shrink: 0;
+    position: relative !important;
+    width: 100%;
+    background-color: #fff;
+    padding: 15px 0;
+    margin-top: auto;
+    border-top: 1px solid #dee2e6;
+}
+
+a {
+    color: var(--main-orange);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+    a:hover {
+        color: var(--dark-orange);
+    }
+
+.navbar {
+    background-color: #fff !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border-bottom: 2px solid var(--main-orange);
+}
+
+.navbar-brand {
+    color: var(--main-orange) !important;
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--main-orange) !important;
+}
+
+.btn-primary {
+    background-color: var(--main-orange) !important;
+    border-color: var(--main-orange) !important;
+}
+
+    .btn-primary:hover {
+        background-color: var(--dark-orange) !important;
+        transform: translateY(-2px);
+    }
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(255, 107, 0, 0.15);
+    }
+
+.dashboard-title {
+    border-left: 5px solid var(--main-orange);
+    padding-left: 15px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}

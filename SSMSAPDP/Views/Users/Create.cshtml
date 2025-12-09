@@ -1,0 +1,212 @@
+﻿@model SSMSAPDP.Models.User
+
+@{
+    ViewData["Title"] = "Create User";
+}
+
+<style>
+    :root {
+        --primary-orange: #ff6b00;
+        --light-orange: #ff9f43;
+        --gradient-orange: linear-gradient(135deg, #ff9f43 0%, #ff6b00 100%);
+        --bg-cream: #fff5ec;
+        --text-dark: #2d3436;
+        --input-bg: #fdfdfd;
+        --card-shadow: 0 10px 30px rgba(255, 107, 0, 0.1);
+    }
+
+    body {
+        background-color: var(--bg-cream);
+        font-family: 'Nunito', 'Segoe UI', sans-serif;
+        color: var(--text-dark);
+    }
+
+    .create-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px 15px;
+    }
+
+    .form-card {
+        background: #ffffff;
+        border-radius: 16px;
+        box-shadow: var(--card-shadow);
+        border-top: 5px solid var(--primary-orange);
+        padding: 40px;
+        width: 100%;
+        max-width: 800px;
+    }
+
+    .form-header {
+        text-align: center;
+        margin-bottom: 35px;
+    }
+
+        .form-header h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary-orange);
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .form-header p {
+            color: #888;
+            font-size: 0.95rem;
+        }
+
+    .control-label {
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: #555;
+        font-size: 0.9rem;
+    }
+
+    .form-control {
+        border: 1px solid #e0e0e0;
+        background-color: var(--input-bg);
+        border-radius: 8px;
+        padding: 12px 15px;
+        font-size: 0.95rem;
+        transition: all 0.3s ease;
+    }
+
+        .form-control:focus {
+            border-color: var(--light-orange);
+            box-shadow: 0 0 0 4px rgba(255, 159, 67, 0.15);
+            background-color: #fff;
+        }
+
+    .button-group {
+        display: flex;
+        gap: 15px;
+        margin-top: 30px;
+        justify-content: flex-end;
+    }
+
+    .btn-submit {
+        background: var(--gradient-orange);
+        border: none;
+        color: white;
+        font-weight: 700;
+        padding: 12px 30px;
+        border-radius: 50px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        transition: transform 0.2s, box-shadow 0.2s;
+        min-width: 150px;
+    }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
+            color: white;
+        }
+
+    .btn-back {
+        background-color: white;
+        border: 1px solid #ddd;
+        color: #666;
+        font-weight: 600;
+        padding: 12px 25px;
+        border-radius: 50px;
+        text-decoration: none;
+        transition: all 0.2s;
+        display: flex;
+        align-items: center;
+    }
+
+        .btn-back:hover {
+            border-color: var(--light-orange);
+            color: var(--primary-orange);
+            background-color: #fffcf5;
+            text-decoration: none;
+        }
+
+    .text-danger {
+        font-size: 0.8rem;
+        margin-top: 4px;
+        display: block;
+    }
+</style>
+
+<div class="create-container">
+    <div class="form-card">
+
+        <div class="form-header">
+            <h1>Create New User</h1>
+            <p>Enter user information to add a new account to the system</p>
+        </div>
+
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <div class="form-group">
+                        <label asp-for="Username" class="control-label">Username</label>
+                        <input asp-for="Username" class="form-control" placeholder="Enter username..." />
+                        <span asp-validation-for="Username" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <div class="form-group">
+                        <label asp-for="Role" class="control-label">Role</label>
+                        <input asp-for="Role" class="form-control" placeholder="e.g., Admin, Student..." />
+                        <span asp-validation-for="Role" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="col-12 mb-3">
+                    <div class="form-group">
+                        <label asp-for="PasswordHash" class="control-label">Password</label>
+                        <input asp-for="PasswordHash" type="password" class="form-control" placeholder="Enter secure password..." />
+                        <span asp-validation-for="PasswordHash" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="col-12 mb-3">
+                    <hr style="border-top: 1px dashed #ddd; margin: 10px 0 20px 0;">
+                    <h5 style="color: var(--primary-orange); font-size: 1rem; font-weight: 700;">Personal Information</h5>
+                </div>
+
+                <div class="col-md-12 mb-3">
+                    <div class="form-group">
+                        <label asp-for="FullName" class="control-label">Full Name</label>
+                        <input asp-for="FullName" class="form-control" placeholder="John Doe" />
+                        <span asp-validation-for="FullName" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <div class="form-group">
+                        <label asp-for="Email" class="control-label">Email Address</label>
+                        <input asp-for="Email" type="email" class="form-control" placeholder="example@email.com" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <div class="form-group">
+                        <label asp-for="Phone" class="control-label">Phone Number</label>
+                        <input asp-for="Phone" class="form-control" placeholder="09xxxx..." />
+                        <span asp-validation-for="Phone" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <a asp-action="Index" class="btn-back">Back to List</a>
+                <input type="submit" value="Create User" class="btn-submit" />
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

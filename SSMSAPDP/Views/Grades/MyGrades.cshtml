@@ -1,0 +1,81 @@
+﻿@model IEnumerable<SSMSAPDP.Models.Grade>
+
+@{
+    ViewData["Title"] = "Personal Grade Report";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-sm">
+        <div class="card-header bg-primary text-white">
+            <h3 class="mb-0"><i class="fas fa-graduation-cap me-2"></i> Academic Results</h3>
+        </div>
+        <div class="card-body">
+
+            @if (!Model.Any())
+            {
+                <div class="text-center py-5 text-muted">
+                    <i class="fas fa-folder-open fa-3x mb-3"></i>
+                    <h4>You currently have no grades.</h4>
+                    <p>Please wait for your teacher to update your results.</p>
+                </div>
+            }
+            else
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover table-bordered align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Course</th>
+                                <th class="text-center">Score</th>
+                                <th>Comment</th>
+                                <th class="text-center">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td class="fw-bold text-primary">@item.Course.Name</td>
+                                    <td class="text-center">
+                                        @if (item.Score >= 5)
+                                        {
+                                            <span class="badge bg-success fs-6">@item.Score</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-danger fs-6">@item.Score</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        @if (string.IsNullOrEmpty(item.Comment))
+                                        {
+                                            <span class="text-muted fst-italic">No comment</span>
+                                        }
+                                        else
+                                        {
+                                            @item.Comment
+                                        }
+                                    </td>
+                                    <td class="text-center">
+                                        @if (item.Score >= 5)
+                                        {
+                                            <span class="text-success fw-bold">
+                                                <i class="fas fa-check-circle"></i> Passed
+                                            </span>
+                                        }
+                                        else
+                                        {
+                                            <span class="text-danger fw-bold">
+                                                <i class="fas fa-times-circle"></i> Failed
+                                            </span>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+        </div>
+    </div>
+</div>

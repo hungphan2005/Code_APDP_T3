@@ -1,0 +1,59 @@
+﻿@model IEnumerable<SSMSAPDP.Models.Course>
+@{
+    ViewData["Title"] = "List of Courses";
+}
+
+<div class="container py-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold text-primary"><i class="bi bi-journal-bookmark-fill me-2"></i>Courses</h2>
+        @if (User.IsInRole("Admin"))
+        {
+            <a asp-action="Create" class="btn btn-primary rounded-pill"><i class="bi bi-plus-lg"></i> Add new</a>
+        }
+    </div>
+
+    <div class="row g-4">
+        @foreach (var item in Model)
+        {
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border-0 shadow-sm hover-shadow transition-card">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between mb-3">
+                            <span class="badge bg-info bg-opacity-10 text-info border border-info rounded-pill px-3">@item.CourseId</span>
+                            <span class="fw-bold text-success">@item.Fee.ToString("N0") ₫</span>
+                        </div>
+                        <h4 class="card-title fw-bold text-dark mb-3">@item.Name</h4>
+
+                        <div class="d-flex align-items-center text-muted mb-2">
+                            <i class="bi bi-person-circle me-2 text-warning"></i>
+                            <span>GV: <b>@(item.Teacher?.User?.FullName ?? "Not assigned yet")</b></span>
+                        </div>
+                        <div class="d-flex align-items-center text-muted">
+                            <i class="bi bi-calendar3 me-2 text-primary"></i>
+                            <span>@item.Schedule</span>
+                        </div>
+                    </div>
+                    <div class="card-footer bg-white border-0 pt-0 pb-3">
+                        <hr class="text-muted opacity-25">
+                        @if (User.IsInRole("Admin"))
+                        {
+                            <a asp-action="Edit" asp-route-id="@item.CourseId" class="btn btn-sm btn-outline-warning">Edit</a>
+                            <a asp-action="Delete" asp-route-id="@item.CourseId" class="btn btn-sm btn-outline-danger">Delete</a>
+                        }
+                        else if (User.IsInRole("Student"))
+                        {
+                            <a asp-controller="Enrollments" asp-action="Create" class="btn btn-sm btn-primary w-100 rounded-pill">Register now</a>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+<style>
+    .hover-shadow:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        transition: all 0.3s;
+    }
+</style>

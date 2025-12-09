@@ -1,0 +1,213 @@
+﻿@model SSMSAPDP.Models.Student
+
+@{
+    ViewData["Title"] = "Edit Student";
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+<style>
+    :root {
+        --primary-orange: #ff6b00;
+        --light-orange: #ff9f43;
+        --gradient-orange: linear-gradient(135deg, #ff9f43 0%, #ff6b00 100%);
+        --bg-cream: #fff5ec;
+        --text-dark: #2d3436;
+        --input-bg: #fdfdfd;
+        --card-shadow: 0 10px 30px rgba(255, 107, 0, 0.1);
+        --border-color: #ffe0b2;
+    }
+
+    body {
+        background-color: var(--bg-cream);
+        font-family: 'Nunito', 'Segoe UI', sans-serif;
+        color: var(--text-dark);
+    }
+
+    .edit-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px 15px;
+        min-height: 80vh;
+    }
+
+    .form-card {
+        background: #ffffff;
+        border-radius: 16px;
+        box-shadow: var(--card-shadow);
+        border-top: 5px solid var(--primary-orange);
+        padding: 40px;
+        width: 100%;
+        max-width: 800px;
+    }
+
+    .form-header {
+        text-align: center;
+        margin-bottom: 30px;
+        border-bottom: 2px dashed var(--border-color);
+        padding-bottom: 20px;
+    }
+
+        .form-header h1 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-orange);
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .form-header p {
+            color: #888;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+    .control-label {
+        font-weight: 700;
+        margin-bottom: 8px;
+        color: #555;
+        font-size: 0.9rem;
+    }
+
+    .form-control {
+        border: 1px solid #e0e0e0;
+        background-color: var(--input-bg);
+        border-radius: 8px;
+        padding: 12px 15px;
+        font-size: 0.95rem;
+        transition: all 0.3s ease;
+    }
+
+        .form-control:focus {
+            border-color: var(--light-orange);
+            box-shadow: 0 0 0 4px rgba(255, 159, 67, 0.15);
+            background-color: #fff;
+        }
+
+    select.form-control {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='5' viewBox='0 0 4 5'%3E%3Cpath fill='%23ff9f43' d='M2 0L0 2h4zm0 5L0 3h4z'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right .75rem center;
+        background-size: 8px 10px;
+    }
+
+    .button-group {
+        display: flex;
+        gap: 15px;
+        margin-top: 30px;
+        justify-content: flex-end;
+    }
+
+    .btn-save {
+        background: var(--gradient-orange);
+        border: none;
+        color: white;
+        font-weight: 700;
+        padding: 12px 30px;
+        border-radius: 50px;
+        transition: transform 0.2s, box-shadow 0.2s;
+        min-width: 140px;
+        text-transform: uppercase;
+        font-size: 0.9rem;
+    }
+
+        .btn-save:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
+            color: white;
+        }
+
+    .btn-cancel {
+        background-color: white;
+        border: 1px solid #ddd;
+        color: #666;
+        font-weight: 600;
+        padding: 12px 25px;
+        border-radius: 50px;
+        text-decoration: none;
+        transition: all 0.2s;
+        display: flex;
+        align-items: center;
+        font-size: 0.9rem;
+    }
+
+        .btn-cancel:hover {
+            border-color: var(--light-orange);
+            color: var(--primary-orange);
+            background-color: #fffcf5;
+            text-decoration: none;
+        }
+
+    .text-danger {
+        font-size: 0.8rem;
+        font-style: italic;
+        margin-top: 5px;
+        display: block;
+    }
+</style>
+
+<div class="edit-container">
+    <div class="form-card">
+
+        <div class="form-header">
+            <h1>Edit Student Information</h1>
+            <p>Modify the student profile in the system</p>
+        </div>
+
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <input type="hidden" asp-for="StudentId" />
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="UserId" class="control-label">Linked User Account</label>
+                        <select asp-for="UserId" class="form-control" asp-items="ViewBag.UserId">
+                            <option value="">-- Select user --</option>
+                        </select>
+                        <span asp-validation-for="UserId" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="Class" class="control-label">Class</label>
+                        <input asp-for="Class" class="form-control" placeholder="Example: 12A1..." />
+                        <span asp-validation-for="Class" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="DOB" class="control-label">Date of Birth</label>
+                        <input asp-for="DOB" type="date" class="form-control" />
+                        <span asp-validation-for="DOB" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="Address" class="control-label">Address</label>
+                        <input asp-for="Address" class="form-control" placeholder="Enter address..." />
+                        <span asp-validation-for="Address" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <a asp-action="Index" class="btn-cancel">
+                    <i class="fas fa-arrow-left me-2"></i> Back
+                </a>
+                <button type="submit" class="btn-save">
+                    <i class="fas fa-save me-2"></i> Save Changes
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @@await Html.RenderPartialAsync("_ValidationScriptsPartial")
+}

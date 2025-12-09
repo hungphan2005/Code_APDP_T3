@@ -1,0 +1,378 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\data\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\data\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\data\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\data\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\grades\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\grades\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\grades\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\grades\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\data\\controllers\\gradescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\data\\controllers\\gradescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\data\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\data\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\data\\controllers\\enrollmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\data\\controllers\\enrollmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\feedbacks\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\feedbacks\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\feedbacks\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\feedbacks\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\schedules\\myschedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\schedules\\myschedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\tuitions\\mytuition.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\tuitions\\mytuition.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|e:\\dowload gg\\code_duong\\sof student management\\ssmsapdp\\views\\tuitions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AEF196C-55A6-4BF2-B485-99E9851C843F}|SSMSAPDP\\SSMSAPDP.csproj|solutionrelative:ssmsapdp\\views\\tuitions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T07:35:14.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Grades\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Grades\\Delete.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Grades\\Delete.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Grades\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T07:35:09.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Data\\DbInitializer.cs",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "SSMSAPDP\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:35:03.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Course.cs",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Models\\Course.cs",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Models\\Course.cs",
+              "RelativeToolTip": "SSMSAPDP\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:34:56.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Data\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Data\\Controllers\\DashboardController.cs",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Data\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "SSMSAPDP\\Data\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:34:49.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Data\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Data\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Data\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SSMSAPDP\\Data\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:52:35.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Grades\\Create.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Grades\\Create.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Grades\\Create.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Grades\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T06:16:56.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GradesController.cs",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Data\\Controllers\\GradesController.cs",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Data\\Controllers\\GradesController.cs",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Data\\Controllers\\GradesController.cs",
+              "RelativeToolTip": "SSMSAPDP\\Data\\Controllers\\GradesController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:16:49.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Data\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Data\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Data\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SSMSAPDP\\Data\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:16:48.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EnrollmentsController.cs",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Data\\Controllers\\EnrollmentsController.cs",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Data\\Controllers\\EnrollmentsController.cs",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Data\\Controllers\\EnrollmentsController.cs",
+              "RelativeToolTip": "SSMSAPDP\\Data\\Controllers\\EnrollmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T05:36:46.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Feedbacks\\Index.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Feedbacks\\Index.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Feedbacks\\Index.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Feedbacks\\Index.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAALEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T08:06:15.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Feedbacks\\Create.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Feedbacks\\Create.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Feedbacks\\Create.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Feedbacks\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T08:06:08.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MySchedule.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Schedules\\MySchedule.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Schedules\\MySchedule.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Schedules\\MySchedule.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Schedules\\MySchedule.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAUwHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T06:15:05.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Students\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Students\\Edit.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Students\\Edit.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Students\\Edit.cshtml",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAgwNUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T05:59:01.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Users\\Index.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAwwOMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T05:58:09.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Users\\Edit.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Users\\Edit.cshtml",
+              "ViewState": "AgIAANAAAAAAAAAAAAAUwOMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T05:57:29.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Users\\Details.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Users\\Details.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Users\\Details.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Users\\Details.cshtml",
+              "ViewState": "AgIAACcBAAAAAAAAAAAAACcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T05:56:41.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Users\\Delete.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Users\\Delete.cshtml",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAwwHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T05:56:14.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T05:55:41.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Users\\Create.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAALUAAAAAAAAAAAAwwMQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T05:55:14.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MyTuition.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Tuitions\\MyTuition.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Tuitions\\MyTuition.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Tuitions\\MyTuition.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Tuitions\\MyTuition.cshtml",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAwwLUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T05:54:39.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Tuitions\\Index.cshtml",
+              "RelativeDocumentMoniker": "SSMSAPDP\\Views\\Tuitions\\Index.cshtml",
+              "ToolTip": "E:\\Dowload GG\\Code_Duong\\SOF Student Management\\SSMSAPDP\\Views\\Tuitions\\Index.cshtml",
+              "RelativeToolTip": "SSMSAPDP\\Views\\Tuitions\\Index.cshtml",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAwwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T05:53:59.602Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

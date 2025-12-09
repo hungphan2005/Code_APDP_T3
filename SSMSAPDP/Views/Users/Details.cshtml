@@ -1,0 +1,295 @@
+﻿@model SSMSAPDP.Models.User
+
+@{
+    ViewData["Title"] = "Account Information";
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+<style>
+    :root {
+        --primary-orange: #ff6b00;
+        --light-orange: #ff9f43;
+        --gradient-orange: linear-gradient(135deg, #ff9f43 0%, #ff6b00 100%);
+        --bg-cream: #fff5ec;
+        --text-dark: #2d3436;
+        --card-shadow: 0 10px 30px rgba(255, 107, 0, 0.15);
+        --border-color: #ffe0b2;
+    }
+
+    body {
+        background-color: var(--bg-cream);
+        font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        color: var(--text-dark);
+    }
+
+    .profile-card {
+        border: none;
+        border-radius: 20px;
+        box-shadow: var(--card-shadow);
+        overflow: hidden;
+        background: white;
+        margin-top: 30px;
+    }
+
+    .profile-header {
+        background: var(--gradient-orange);
+        padding: 40px 20px 50px 20px;
+        text-align: center;
+        color: white;
+        position: relative;
+    }
+
+        .profile-header::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+            width: 100%;
+            height: 40px;
+            background: white;
+            border-radius: 50% 50% 0 0;
+        }
+
+    .avatar-container {
+        position: relative;
+        margin-bottom: 15px;
+        z-index: 10;
+    }
+
+    .avatar-circle {
+        width: 110px;
+        height: 110px;
+        background: white;
+        border-radius: 50%;
+        color: var(--primary-orange);
+        font-size: 45px;
+        font-weight: 800;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        border: 4px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .user-name {
+        font-weight: 800;
+        font-size: 1.8rem;
+        margin-bottom: 5px;
+        color: var(--text-dark);
+    }
+
+    .role-badge {
+        background-color: #fff3e0;
+        color: var(--primary-orange);
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-weight: 700;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        border: 1px solid var(--border-color);
+        display: inline-block;
+        margin-bottom: 25px;
+    }
+
+    .profile-body {
+        padding: 10px 40px 40px 40px;
+    }
+
+    .info-row {
+        padding: 15px 0;
+        border-bottom: 1px dashed #eee;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transition: background 0.2s;
+    }
+
+        .info-row:last-child {
+            border-bottom: none;
+        }
+
+        .info-row:hover {
+            background-color: #fffcf8;
+        }
+
+    .info-icon {
+        width: 32px;
+        height: 32px;
+        background-color: #fff3e0;
+        color: var(--primary-orange);
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 12px;
+        font-size: 0.9rem;
+    }
+
+    .info-label {
+        font-weight: 700;
+        color: #888;
+        display: flex;
+        align-items: center;
+    }
+
+    .info-value {
+        font-weight: 600;
+        color: #333;
+        text-align: right;
+    }
+
+    .card-footer-custom {
+        padding: 20px 40px 30px 40px;
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .btn-edit {
+        background: var(--gradient-orange);
+        color: white;
+        border: none;
+        padding: 10px 25px;
+        border-radius: 50px;
+        font-weight: 700;
+        transition: all 0.3s;
+        text-decoration: none;
+        box-shadow: 0 4px 10px rgba(255, 107, 0, 0.3);
+    }
+
+        .btn-edit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(255, 107, 0, 0.4);
+            color: white;
+        }
+
+    .btn-back {
+        background: white;
+        color: #666;
+        border: 1px solid #ddd;
+        padding: 10px 25px;
+        border-radius: 50px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s;
+    }
+
+        .btn-back:hover {
+            border-color: var(--primary-orange);
+            color: var(--primary-orange);
+            background-color: #fff8f0;
+        }
+</style>
+
+<div class="container mb-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <div class="profile-card">
+
+                <div class="profile-header">
+                    <div class="avatar-container">
+                        <div class="avatar-circle">
+                            @if (!string.IsNullOrEmpty(Model.Username))
+                            {
+                                @Model.Username.Substring(0, 1).ToUpper()
+                            }
+                            else
+                            {
+                                <span>U</span>
+                            }
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-body text-center">
+
+                    <h3 class="user-name">@Model.FullName</h3>
+                    <span class="role-badge">@Model.Role</span>
+
+                    <div class="text-start mt-4">
+
+                        <div class="info-row">
+                            <span class="info-label">
+                                <span class="info-icon"><i class="fas fa-user"></i></span>
+                                Username
+                            </span>
+                            <span class="info-value">@Model.Username</span>
+                        </div>
+
+                        <div class="info-row">
+                            <span class="info-label">
+                                <span class="info-icon"><i class="fas fa-envelope"></i></span>
+                                Email
+                            </span>
+                            <span class="info-value">@Model.Email</span>
+                        </div>
+
+                        <div class="info-row">
+                            <span class="info-label">
+                                <span class="info-icon"><i class="fas fa-phone"></i></span>
+                                Phone Number
+                            </span>
+                            <span class="info-value">@(Model.Phone ?? "Not updated")</span>
+                        </div>
+
+                        @if (Model.Role == "Student" && ViewBag.DOB != null)
+                        {
+                            <div class="info-row">
+                                <span class="info-label">
+                                    <span class="info-icon"><i class="fas fa-birthday-cake"></i></span>
+                                    Date of Birth
+                                </span>
+                                <span class="info-value">
+                                    @(Convert.ToDateTime(ViewBag.DOB).ToString("dd/MM/yyyy"))
+                                </span>
+                            </div>
+
+                            <div class="info-row">
+                                <span class="info-label">
+                                    <span class="info-icon"><i class="fas fa-school"></i></span>
+                                    Class
+                                </span>
+                                <span class="info-value">
+                                    <span class="badge bg-secondary">@ViewBag.Class</span>
+                                </span>
+                            </div>
+
+                            <div class="info-row">
+                                <span class="info-label">
+                                    <span class="info-icon"><i class="fas fa-map-marker-alt"></i></span>
+                                    Address
+                                </span>
+                                <span class="info-value">@ViewBag.Address</span>
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <div class="card-footer-custom">
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <a asp-action="Index" class="btn-back">
+                            <i class="fas fa-arrow-left me-1"></i> List
+                        </a>
+                    }
+                    else
+                    {
+                        <a asp-controller="Dashboard" asp-action="Student" class="btn-back">
+                            <i class="fas fa-arrow-left me-1"></i> Home
+                        </a>
+                    }
+
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <a asp-action="Edit" asp-route-id="@Model.UserId" class="btn-edit">
+                            <i class="fas fa-pen me-1"></i> Edit
+                        </a>
+                    }
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>

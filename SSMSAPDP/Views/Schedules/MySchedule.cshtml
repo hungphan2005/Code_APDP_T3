@@ -1,0 +1,118 @@
+﻿@model IEnumerable<SSMSAPDP.Models.Schedule>
+
+@{
+    ViewData["Title"] = "My Schedule";
+}
+
+<style>
+    .my-schedule-container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding-top: 30px;
+    }
+
+    .schedule-card {
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        border-left: 6px solid #0d6efd;
+        margin-bottom: 25px;
+        transition: transform 0.3s ease;
+        overflow: hidden;
+    }
+
+        .schedule-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+    .card-body {
+        padding: 25px;
+    }
+
+    .day-badge {
+        background-color: #e7f1ff;
+        color: #0d6efd;
+        font-weight: 700;
+        padding: 6px 15px;
+        border-radius: 20px;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+
+    .course-title {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #333;
+        margin-bottom: 10px;
+    }
+
+    .info-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 5px;
+        color: #555;
+        font-weight: 500;
+    }
+
+        .info-item i {
+            width: 25px;
+            color: #ff6b00;
+        }
+
+    .empty-state {
+        text-align: center;
+        padding: 50px;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+</style>
+
+<div class="my-schedule-container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold text-primary"><i class="bi bi-calendar-check me-2"></i> My Schedule</h2>
+        <a asp-controller="Dashboard" asp-action="Student" class="btn btn-outline-secondary rounded-pill px-4">
+            <i class="bi bi-arrow-left me-1"></i> Dashboard
+        </a>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="empty-state">
+            <i class="bi bi-calendar-x text-muted" style="font-size: 4rem;"></i>
+            <h4 class="mt-3 text-secondary">You don't have any schedules yet.</h4>
+            <p class="text-muted">You may not have enrolled in any course or the course hasn't been scheduled yet.</p>
+            <a asp-controller="Enrollments" asp-action="Create" class="btn btn-primary mt-3 px-4 rounded-pill">
+                Enroll in a course
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="row">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-6">
+                    <div class="schedule-card">
+                        <div class="card-body">
+                            <span class="day-badge">@item.DayOfWeek</span>
+                            <h5 class="course-title">@item.Course.Name</h5>
+
+                            <div class="info-item">
+                                <i class="bi bi-clock-history"></i>
+                                <span>@item.StartTime - @item.EndTime</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <span>Room: @item.Room</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

@@ -1,0 +1,147 @@
+﻿@model SSMSAPDP.Models.Course
+
+@{
+    ViewData["Title"] = "Create New Course";
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+<style>
+    .course-card {
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        border: none;
+        overflow: hidden;
+        margin-top: 30px;
+    }
+
+    .card-header-course {
+        background: linear-gradient(45deg, #FF512F, #DD2476);
+        padding: 20px;
+        color: white;
+    }
+
+        .card-header-course h3 {
+            margin: 0;
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+
+    .card-body-course {
+        padding: 40px;
+    }
+
+    .form-label {
+        font-weight: 600;
+        color: #333;
+    }
+
+    .input-group-text {
+        background-color: #f8f9fa;
+        color: #DD2476;
+        border: 1px solid #ced4da;
+    }
+
+    .form-control, .form-select {
+        border-radius: 0 8px 8px 0;
+        padding: 10px 15px;
+    }
+
+    .input-group-text {
+        border-radius: 8px 0 0 8px;
+    }
+
+    .form-control:focus, .form-select:focus {
+        border-color: #DD2476;
+        box-shadow: 0 0 0 0.2rem rgba(221, 36, 118, 0.25);
+    }
+
+    .btn-create-course {
+        background: linear-gradient(45deg, #FF512F, #DD2476);
+        border: none;
+        color: white;
+        padding: 12px;
+        font-weight: 700;
+        border-radius: 8px;
+        width: 100%;
+        transition: 0.3s;
+    }
+
+        .btn-create-course:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(221, 36, 118, 0.4);
+            color: white;
+        }
+</style>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card course-card">
+                <div class="card-header-course text-center">
+                    <h3><i class="fas fa-book-reader me-2"></i> Create New Course</h3>
+                </div>
+
+                <div class="card-body-course">
+                    <form asp-action="Create">
+                        <div asp-validation-summary="All" class="text-danger mb-3 border p-2 bg-light rounded"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="Name" class="form-label">Course Name</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="fas fa-heading"></i></span>
+                                <input asp-for="Name" class="form-control" placeholder="E.g., C# Programming, English..." />
+                            </div>
+                            <span asp-validation-for="Name" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="TeacherId" class="form-label">Instructor</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="fas fa-chalkboard-teacher"></i></span>
+                                <select asp-for="TeacherId" class="form-select" asp-items="ViewBag.TeacherId">
+                                    <option disabled selected>-- Select a Teacher --</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Schedule" class="form-label">Schedule</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="far fa-calendar-alt"></i></span>
+                                <input asp-for="Schedule" class="form-control" placeholder="E.g., Mon-Wed-Fri (6PM - 8PM)" />
+                            </div>
+                            <span asp-validation-for="Schedule" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Fee" class="form-label">Tuition Fee (VND)</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="fas fa-money-bill-wave"></i></span>
+                                <input asp-for="Fee" type="number" class="form-control" placeholder="0" />
+                            </div>
+                            <span asp-validation-for="Fee" class="text-danger small"></span>
+                        </div>
+
+                        <div class="d-grid">
+                            <input type="submit" value="Create Course" class="btn btn-create-course" />
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <a asp-action="Index" class="text-decoration-none text-secondary">
+                                <i class="fas fa-arrow-left"></i> Back to List
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,129 @@
+@{
+    ViewData["Title"] = "Access Denied";
+}
+
+<style>
+    :root {
+        --primary-orange: #ff6b00;
+        --light-orange: #ff9f43;
+        --bg-cream: #fff5ec;
+        --text-dark: #2d3436;
+    }
+
+    body {
+        background-color: var(--bg-cream);
+        font-family: 'Nunito', 'Segoe UI', sans-serif;
+    }
+
+    .access-denied-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 80vh;
+        padding: 20px;
+    }
+
+    .denied-card {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(255, 107, 0, 0.15);
+        padding: 60px 40px;
+        text-align: center;
+        max-width: 600px;
+        width: 100%;
+        border-top: 5px solid var(--primary-orange);
+    }
+
+    .denied-icon {
+        font-size: 100px;
+        color: var(--primary-orange);
+        margin-bottom: 20px;
+        animation: shake 0.5s;
+    }
+
+    @@keyframes shake {
+        0%, 100% { transform: translateX(0); }
+        25% { transform: translateX(-10px); }
+        75% { transform: translateX(10px); }
+    }
+
+    .denied-card h1 {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: var(--primary-orange);
+        margin-bottom: 15px;
+    }
+
+    .denied-card h2 {
+        font-size: 1.3rem;
+        color: #666;
+        font-weight: 600;
+        margin-bottom: 25px;
+    }
+
+    .denied-card p {
+        color: #888;
+        font-size: 1rem;
+        line-height: 1.6;
+        margin-bottom: 30px;
+    }
+
+    .btn-home {
+        background: linear-gradient(135deg, #ff9f43 0%, #ff6b00 100%);
+        border: none;
+        color: white;
+        font-weight: 700;
+        padding: 15px 40px;
+        border-radius: 50px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        text-decoration: none;
+        display: inline-block;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-home:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 20px rgba(255, 107, 0, 0.3);
+        color: white;
+        text-decoration: none;
+    }
+
+    .info-box {
+        background-color: #fff5ec;
+        border-left: 4px solid var(--light-orange);
+        padding: 15px 20px;
+        margin-top: 30px;
+        border-radius: 8px;
+        text-align: left;
+    }
+
+    .info-box strong {
+        color: var(--primary-orange);
+    }
+</style>
+
+<div class="access-denied-container">
+    <div class="denied-card">
+        <div class="denied-icon">🚫</div>
+        
+        <h1>Access Denied</h1>
+        <h2>Bạn không có quyền truy cập trang này</h2>
+        
+        <p>
+            Xin lỗi, bạn không có đủ quyền hạn để truy cập trang này. 
+            Vui lòng liên hệ quản trị viên nếu bạn cho rằng đây là lỗi.
+        </p>
+
+        <div class="info-box">
+            <strong>Lưu ý:</strong> Trang này yêu cầu quyền truy cập đặc biệt. 
+            Nếu bạn cần quyền truy cập, vui lòng liên hệ với quản trị viên hệ thống.
+        </div>
+
+        <div style="margin-top: 30px;">
+            <a asp-controller="Home" asp-action="Index" class="btn-home">
+                ← Quay về Trang chủ
+            </a>
+        </div>
+    </div>
+</div>

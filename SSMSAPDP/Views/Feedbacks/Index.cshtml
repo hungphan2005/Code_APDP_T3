@@ -1,0 +1,219 @@
+﻿@model IEnumerable<SSMSAPDP.Models.Feedback>
+
+@{
+    ViewData["Title"] = "Feedback List";
+}
+
+<style>
+    
+    :root {
+        --primary-color: #ff6b00; 
+        --primary-hover: #e65100; 
+        --light-bg: #fff5ec; 
+        --table-head-bg: #ffebd7; 
+        --card-shadow: 0 5px 20px rgba(230, 81, 0, 0.08);
+        --text-dark: #5a5c69;
+        --text-muted: #858796;
+        --border-color: #ffe0b2;
+    }
+
+    body {
+        background-color: var(--light-bg);
+        font-family: 'Nunito', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        color: var(--text-dark);
+    }
+
+
+    .page-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 24px;
+        margin-top: 20px;
+    }
+
+    .page-title {
+        font-size: 1.75rem;
+        color: var(--primary-color);
+        font-weight: 800;
+        margin: 0;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .btn-create-new {
+        background: linear-gradient(45deg, #ff9f43, #ff6b00);
+        color: white;
+        padding: 10px 24px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        box-shadow: 0 4px 10px rgba(255, 107, 0, 0.3);
+        transition: all 0.3s ease;
+        border: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+        .btn-create-new:hover {
+            background: linear-gradient(45deg, #ff6b00, #e65100);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(255, 107, 0, 0.4);
+            text-decoration: none;
+        }
+
+    
+    .table-card {
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: var(--card-shadow);
+        overflow: hidden;
+        border: 1px solid var(--border-color);
+    }
+
+    .custom-table {
+        width: 100%;
+        margin-bottom: 0;
+        color: var(--text-dark);
+        border-collapse: collapse;
+    }
+
+        .custom-table thead th {
+            background-color: var(--table-head-bg);
+            color: var(--primary-hover);
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            padding: 16px 20px;
+            border-bottom: 2px solid #ffcc80;
+            border-top: none;
+            white-space: nowrap;
+        }
+
+        .custom-table tbody td {
+            padding: 16px 20px;
+            vertical-align: middle;
+            border-top: 1px solid #ffeee0;
+            font-size: 0.95rem;
+        }
+
+        .custom-table tbody tr:hover {
+            background-color: #fff8f0;
+        }
+
+
+    .sender-name {
+        font-weight: 700;
+        color: var(--primary-color);
+    }
+
+    
+    .content-cell {
+        max-width: 350px; 
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis; 
+        color: #666;
+    }
+
+   
+    .action-group {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .btn-action {
+        padding: 6px 12px;
+        border-radius: 6px;
+        font-size: 0.85rem;
+        text-decoration: none;
+        transition: all 0.2s;
+        font-weight: 600;
+        border: 1px solid transparent;
+    }
+
+    .btn-edit {
+        color: #e67e22;
+        background: #fff3e0;
+        border-color: #ffe0b2;
+    }
+
+        .btn-edit:hover {
+            background: #e67e22;
+            color: white;
+        }
+
+    .btn-details {
+        color: var(--primary-color);
+        background: #ffeadd;
+        border-color: #ffccbc;
+    }
+
+        .btn-details:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+
+    .btn-delete {
+        color: #e74a3b;
+        background: #feeced;
+        border-color: #fcd0d3;
+    }
+
+        .btn-delete:hover {
+            background: #e74a3b;
+            color: white;
+        }
+
+</style>
+
+<div class="container-fluid">
+
+    <div class="page-header">
+        <h1 class="page-title">Feedback Management</h1>
+        <a asp-action="Create" class="btn-create-new">
+            + Write New Response
+        </a>
+    </div>
+
+    <div class="table-card">
+        <div class="table-responsive">
+            <table class="table custom-table">
+                <thead>
+                    <tr>
+                        <th>@Html.DisplayNameFor(model => model.User)</th>
+                        <th>@Html.DisplayNameFor(model => model.TargetId)</th>
+                        <th>@Html.DisplayNameFor(model => model.Content)</th>
+                        <th>@Html.DisplayNameFor(model => model.DateCreated)</th>
+                       
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td class="sender-name">
+                                @Html.DisplayFor(modelItem => item.User.FullName)
+                            </td>
+                            <td>
+                                <span style="font-family: monospace; background: #f8f9fa; padding: 2px 6px; border-radius: 4px; border: 1px solid #dee2e6;">
+                                    @Html.DisplayFor(modelItem => item.TargetId)
+                                </span>
+                            </td>
+                            <td class="content-cell" title="@item.Content">
+                                @Html.DisplayFor(modelItem => item.Content)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.DateCreated)
+                            </td>
+                           
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

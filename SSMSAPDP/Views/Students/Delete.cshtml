@@ -1,0 +1,206 @@
+﻿@model SSMSAPDP.Models.Student
+
+@{
+    ViewData["Title"] = "Delete Student";
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+<style>
+    :root {
+        --primary-orange: #ff6b00;
+        --light-orange: #ff9f43;
+        --bg-cream: #fff5ec;
+        --text-dark: #2d3436;
+        --danger-red: #e74a3b;
+        --card-shadow: 0 10px 30px rgba(255, 107, 0, 0.1);
+    }
+
+    body {
+        background-color: var(--bg-cream);
+        font-family: 'Nunito', 'Segoe UI', sans-serif;
+        color: var(--text-dark);
+    }
+
+    .delete-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px 15px;
+        min-height: 80vh;
+    }
+
+    .delete-card {
+        background: #ffffff;
+        border-radius: 16px;
+        box-shadow: var(--card-shadow);
+        border-top: 5px solid var(--danger-red);
+        padding: 40px;
+        width: 100%;
+        max-width: 600px;
+        text-align: center;
+    }
+
+    .warning-icon {
+        font-size: 4rem;
+        color: var(--danger-red);
+        margin-bottom: 20px;
+        animation: pulse 2s infinite;
+    }
+
+    @@keyframes pulse {
+        0% {
+            transform: scale(1);
+            opacity: 1;
+        }
+
+        50% {
+            transform: scale(1.1);
+            opacity: 0.8;
+        }
+
+        100% {
+            transform: scale(1);
+            opacity: 1;
+        }
+    }
+
+    .delete-title {
+        font-size: 1.8rem;
+        font-weight: 800;
+        color: var(--danger-red);
+        margin-bottom: 10px;
+        text-transform: uppercase;
+    }
+
+    .delete-message {
+        color: #666;
+        margin-bottom: 30px;
+        font-size: 1rem;
+    }
+
+    .info-box {
+        background-color: #fff8f0;
+        border: 1px dashed var(--primary-orange);
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 30px;
+        text-align: left;
+    }
+
+    .info-row {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 12px;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 8px;
+    }
+
+        .info-row:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+    .info-label {
+        font-weight: 700;
+        color: #555;
+        font-size: 0.9rem;
+    }
+
+    .info-value {
+        font-weight: 600;
+        color: var(--text-dark);
+        text-align: right;
+    }
+
+    .button-group {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .btn-delete-confirm {
+        background-color: var(--danger-red);
+        color: white;
+        border: none;
+        padding: 12px 30px;
+        border-radius: 50px;
+        font-weight: 700;
+        text-transform: uppercase;
+        transition: all 0.3s;
+        box-shadow: 0 4px 10px rgba(231, 74, 59, 0.3);
+    }
+
+        .btn-delete-confirm:hover {
+            background-color: #c0392b;
+            transform: translateY(-2px);
+        }
+
+    .btn-cancel {
+        background-color: white;
+        color: #666;
+        border: 1px solid #ddd;
+        padding: 12px 30px;
+        border-radius: 50px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s;
+        display: flex;
+        align-items: center;
+    }
+
+        .btn-cancel:hover {
+            background-color: #f8f9fa;
+            color: var(--primary-orange);
+            border-color: var(--primary-orange);
+        }
+</style>
+
+<div class="delete-container">
+    <div class="delete-card">
+
+        <i class="fas fa-exclamation-triangle warning-icon"></i>
+
+        <h1 class="delete-title">Delete Student?</h1>
+        <p class="delete-message">This action cannot be undone. Are you sure you want to delete this student's profile?</p>
+
+        <div class="info-box">
+            <div class="info-row">
+                <span class="info-label">Full Name:</span>
+                <span class="info-value">@Html.DisplayFor(model => model.User.FullName)</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Class:</span>
+                <span class="info-value">
+                    @(string.IsNullOrEmpty(Model.Class) ? "---" : Model.Class)
+                </span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Date of Birth:</span>
+                <span class="info-value">
+                    @(Model.DOB.HasValue? Model.DOB.Value.ToString("dd/MM/yyyy") : "---")
+                </span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Address:</span>
+                <span class="info-value">
+                    @(string.IsNullOrEmpty(Model.Address) ? "---" : Model.Address)
+                </span>
+            </div>
+        </div>
+
+        <form asp-action="Delete" class="button-group">
+            <input type="hidden" asp-for="StudentId" />
+
+            <a asp-action="Index" class="btn-cancel">
+                <i class="fas fa-arrow-left me-2"></i> Back
+            </a>
+
+            <button type="submit" class="btn-delete-confirm">
+                <i class="fas fa-trash-alt me-2"></i> Confirm Delete
+            </button>
+        </form>
+
+    </div>
+</div>

@@ -1,0 +1,36 @@
+﻿@model SSMSAPDP.Models.OnlineService
+@{
+    ViewData["Title"] = "Submit Request";
+}
+
+<div class="row justify-content-center py-5">
+    <div class="col-md-6">
+        <div class="card shadow-lg border-0 rounded-3">
+            <div class="card-header bg-warning bg-gradient text-white text-center py-3">
+                <h4 class="mb-0 fw-bold"><i class="bi bi-send-fill me-2"></i>Submit Online Request</h4>
+            </div>
+            <div class="card-body p-4">
+                <form asp-action="Create">
+                    <div class="mb-3">
+                        <label class="form-label fw-bold text-secondary">Service Type</label>
+                        <select asp-for="Type" class="form-select form-select-lg">
+                            <option value="Sick Leave Request">Sick Leave Request</option>
+                            <option value="Academic Result Reservation">Academic Result Reservation</option>
+                            <option value="Transcript Request">Transcript Request</option>
+                            <option value="Student Verification">Student Verification Letter</option>
+                        </select>
+                    </div>
+                    <div class="mb-4">
+                        <label class="form-label fw-bold text-secondary">Reason / Notes</label>
+                        <textarea asp-for="Reason" class="form-control" rows="4" placeholder="Enter detailed reason..."></textarea>
+                        <span asp-validation-for="Reason" class="text-danger"></span>
+                    </div>
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-warning text-white fw-bold btn-lg">Submit Request</button>
+                        <a asp-action="Index" class="btn btn-light text-muted">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
